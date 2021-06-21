@@ -1,6 +1,6 @@
 Cron Plugins execute code on an interval.
 
-## To start developing a SpikeKit Standard Plugin
+## To start developing a SpikeKit Cron Plugin
 
 1. Fork this repository to create your own working copy.
 2. Copy `/src/plugins/blueprintCronPlugin` and rename the folder to something unique.
