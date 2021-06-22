@@ -12,6 +12,7 @@ SpikeKit provides several functions and constants to provide your SpikeKit Plugi
 + `function reply(content, message)` - Reply to an inbound message.
   + `content` - {`Discord.MessageEmbed`} A MessageEmbed generated with `createEmbed()`.
   + `channel` - {`string`} The name of the channel you wish to send to *without the leading #*.
+    + **NOTE:** Not all channels are available to send to. See `consts.json` for a full list.
   + `message` - {`Discord.Message`} The inbound Discord Message passed to you through a blueprint function.
   + Throws
     + "Invalid message" if the message is not properly provided.
