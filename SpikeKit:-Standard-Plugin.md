@@ -21,7 +21,7 @@ The items that appear in the blueprint plugin are required for your SpikeKit Plu
   + `prefix` - {`string`} The current prefix being used by the bot.
   + `command` - {`string`} The command the user is requesting help about.
   + `args` - {`string`} The rest of the message.
-+ `function shortHelp()` - Handles the message your plugin displays on the main help screen.
++ `function shortHelp(prefix)` - Handles the message your plugin displays on the main help screen.
   + Returns the string to be shown on the main help screen. This should be a summary of your commands. Extensive help text should be provided for each command via `help()`.
   + `prefix` - {`string`} The current prefix being used by the bot.
 + `function processCommand(command, args, bot, message)` - Handles the commands your plugin supports.
