@@ -16,14 +16,10 @@ $exec
 ## Available Functions
 
 Function | Description | Example
-
-head(array) | returns the first element of an array | (head (1 2 3 4)) ;;returns 1;;
-
-tail(array) | returns all but the first element of an array | (tail (1 2 3 4)) ;;returns (2 3 4);;
-
-print(input) | prints the value of the input | (print (1 2 3 4)) ;;prints [1, 2, 3, 4]
-
-add(array) | returns the sum of all values in the array | (add (1 2 3 4)) ;;returns 10;;
-
-sub(array) | returns the difference of all values in the array | (sub (7 4)) ;;returns 3;;
 --- | --- | --- 
+head(array) | returns the first element of an array | (head (1 2 3 4)) ;;returns 1;;
+tail(array) | returns all but the first element of an array | (tail (1 2 3 4)) ;;returns (2 3 4);;
+print(input) | prints the value of the input | (print (1 2 3 4)) ;;prints [1, 2, 3, 4]
+add(array) | returns the sum of all values in the array | (add (1 2 3 4)) ;;returns 10;;
+sub(array) | returns the difference of all values in the array | (sub (7 4)) ;;returns 3;;
+
