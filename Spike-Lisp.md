@@ -17,9 +17,9 @@ $exec
 
 Function | Description | Example
 --- | --- | --- 
-head(array) | returns the first element of an array | (head (1 2 3 4)) ;;returns 1;;
-tail(array) | returns all but the first element of an array | (tail (1 2 3 4)) ;;returns (2 3 4);;
-print(input) | prints the value of the input | (print (1 2 3 4)) ;;prints [1, 2, 3, 4]
-add(array) | returns the sum of all values in the array | (add (1 2 3 4)) ;;returns 10;;
-sub(array) | returns the difference of all values in the array | (sub (7 4)) ;;returns 3;;
+`head` | Get the first item of a list | `(head (1 2 3 4))` => `1`
+`tail` | Get all but the first element of a list | `(tail (1 2 3 4))` => `(2 3 4)`
+`print` | Print the value of the input. Since Spike-Lisp executes as a [REPL](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop), this isn't strictly necessary for all programs. | `(print (1 2 3 4))` prints `1,2,3,4`
+`add` | Sum all values in the list | `(add (1 2 3 4))` => `10`
+`sub` | Find the difference of all values in the list, left to right | `(sub (7 4 1))` => `2`
 
