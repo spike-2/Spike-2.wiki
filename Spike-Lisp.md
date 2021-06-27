@@ -17,9 +17,14 @@ $exec
 
 Function | Description | Example
 --- | --- | --- 
-`head` | Get the first item of a list | `(head (1 2 3 4))` => `1`
-`tail` | Get all but the first element of a list | `(tail (1 2 3 4))` => `(2 3 4)`
-`print` | Print the value of the input. Since Spike-Lisp executes as a [REPL](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop), this isn't strictly necessary for all programs. | `(print (1 2 3 4))` prints `1,2,3,4`
-`add` | Sum all values in the list | `(add (1 2 3 4))` => `10`
-`sub` | Find the difference of all values in the list, left to right | `(sub (7 4 1))` => `2`
-
+head(array) | returns the first element of an array | (head (1 2 3 4)) ;;returns 1;;
+tail(array) | returns all but the first element of an array | (tail (1 2 3 4)) ;;returns (2 3 4);;
+print(input) | prints the value of the input | (print (1 2 3 4)) ;;prints (1, 2, 3, 4)
+add(array) | returns the sum of all values in the array | (add (1 2 3 4)) ;;returns 10;;
+sub(array) | returns the difference of all values in the array | (sub (7 4)) ;;returns 3;;
+mult(array) | returns the product of all values in the array | (mult (1 2 3 4)) ;;returns 24;;
+div(array) | returns the quotient of all values in the array | (div (56 8)) ;;returns 7;;
+push(value (array)) | pushes a value onto the end of an array | (push (4 (1 2 3))) ;;returns (1 2 3 4);;
+get(index (array)) | returns the value in an array at a given index | (get (2 (1 2 3 4 5))) ;;returns 3;;
+length(array) | returns the length of a given array | (length (1 2 3 4) ;;returns 4;;
+eval(input) | evaluates an expression as a Spike command | (eval ("$wallet @user")) ;;will run $wallet on @user;;
