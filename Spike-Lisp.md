@@ -28,4 +28,4 @@ Function | Description | Example
 `get` | Get value at given index of list. | `(get (2 (1 2 3 4 5)))` => `3`
 `length` | Get length of list. | `(length (1 2 3 4)` => `4`
 `eval` | Evaluate an expression as a Spike command. | `(eval ("$wallet @user"))` will run $wallet on @user
-`;; comment ;;` | A comment. | `;; this is a comment ;;`
+`;;comment;;` | A comment. | `;; this is a comment ;;`
