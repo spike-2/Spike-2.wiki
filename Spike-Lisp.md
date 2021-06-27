@@ -17,14 +17,15 @@ $exec
 
 Function | Description | Example
 --- | --- | --- 
-head(array) | returns the first element of an array | (head (1 2 3 4)) ;;returns 1;;
-tail(array) | returns all but the first element of an array | (tail (1 2 3 4)) ;;returns (2 3 4);;
-print(input) | prints the value of the input | (print (1 2 3 4)) ;;prints (1, 2, 3, 4)
-add(array) | returns the sum of all values in the array | (add (1 2 3 4)) ;;returns 10;;
-sub(array) | returns the difference of all values in the array | (sub (7 4)) ;;returns 3;;
-mult(array) | returns the product of all values in the array | (mult (1 2 3 4)) ;;returns 24;;
-div(array) | returns the quotient of all values in the array | (div (56 8)) ;;returns 7;;
-push(value (array)) | pushes a value onto the end of an array | (push (4 (1 2 3))) ;;returns (1 2 3 4);;
-get(index (array)) | returns the value in an array at a given index | (get (2 (1 2 3 4 5))) ;;returns 3;;
-length(array) | returns the length of a given array | (length (1 2 3 4) ;;returns 4;;
-eval(input) | evaluates an expression as a Spike command | (eval ("$wallet @user")) ;;will run $wallet on @user;;
+`head` | Get first element of list. | `(head (1 2 3 4))` => `1`
+`tail` | Get list without first element. | `(tail (1 2 3 4))` => `(2 3 4)`
+`print` | Print input. Not strictly necessary as Spike-Lisp runs as a REPL. | `(print (1 2 3 4))`
+`add` | Sum all values in list, left to right. | `(add (1 2 3 4))` => `10`
+`sub` | Find difference of all values in list, left to right. | `(sub (7 4 1))` => `2`
+`mult` | Find product of all values in list, left to right. | `(mult (1 2 3 4))` => `24`
+`div` | Find quotient of all values in list, left to right. | `(div (56 8))` => `7`
+`push` | Push value to end of list. | `(push (4 (1 2 3)))` => `(1 2 3 4)`
+`get` | Get value at given index of list. | `(get (2 (1 2 3 4 5)))` => `3`
+`length` | Get length of list. | `(length (1 2 3 4)` => `4`
+`eval` | Evaluate an expression as a Spike command. | `(eval ("$wallet @user"))` will run $wallet on @user
+`;; comment ;;` | A comment. | `;; this is a comment ;;`
