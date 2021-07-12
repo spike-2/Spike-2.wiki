@@ -30,3 +30,19 @@ The items that appear in the blueprint plugin are required for your SpikeKit Plu
   + `args` - {`string`} The rest of the message.
   + `bot` - {`Discord.Client`} The instantiated Discord Client for use in SpikeKit functions.
   + `message` - {`Discord.Message`} The instantiated Discord Message representing the user's message for use in SpikeKit functions.
+
+## Optional Blueprint Items
++ `function processReaction(reaction, user, add, bot)` - Handles reactions added/removed to/from embeds sent by this plugin.
+  + For `processReaction` to be called on a plugin...
+    + `processReaction` must be exported
+    + Message reacted to must be an embed sent through Spike or Simone
+    + Message must be cached. That means it's either been sent since the bot started or is manually cached
+    + Title of embed must contain the name of the plugin (case insensitive)
+  + Does not return anything. You should instead send messages via SpikeKit as required.
+  + `reaction` - {`Discord.MessageReaction`} Message Reaction object for the reaction added/removed.
+  + `user` - {`Discord.User`} User who applied reaction / User whose reaction was removed
+  + `add` - {`boolean`} True if reaction added, False if removed
+  + `bot` - {`Discord.Client`} The instantiated Discord Client for use in SpikeKit functions.
++ `function onBotStart(bot)` - Runs when the bot starts
+  + Only runs if exported from the plugin module
+  + `bot` - {`Discord.Client`} The instantiated Discord Client for use in SpikeKit functions.
