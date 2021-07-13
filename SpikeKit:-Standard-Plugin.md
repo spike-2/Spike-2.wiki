@@ -37,7 +37,7 @@ The items that appear in the blueprint plugin are required for your SpikeKit Plu
     + `processReaction` must be exported
     + Message reacted to must be an embed sent through Spike or Simone
     + Message must be cached. That means it's either been sent since the bot started or is manually cached
-    + Title of embed must contain the name of the plugin (case insensitive)
+    + Title of embed must start with `${NAME}: ` (case insensitive)
     + Reaction must've been added or removed by a user other than Spike or Simone
   + Does not return anything. You should instead send messages via SpikeKit as required.
   + `reaction` - {`Discord.MessageReaction`} Message Reaction object for the reaction added/removed.
