@@ -5,7 +5,7 @@ Spike Bucks are the currency of Spike. You can use them in a variety of places.
 ## How do I earn Spike Bucks?
 
 + Sending messages in the server
-+ Gambling in the [Gamble module](https://github.com/jwMaxwell/Spike-2/wiki/Gamble)
++ [Gambling](https://github.com/jwMaxwell/Spike-2/wiki/Gamble#games) in the Gamble module
 + A [gift](https://github.com/jwMaxwell/Spike-2/wiki/Gamble#gift) from a friend (in the Gamble module)
 
 ## How do I check my balance?
