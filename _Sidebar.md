@@ -1,3 +1,5 @@
+## [Home](https://github.com/jwMaxwell/Spike-2/wiki)
+
 ## Contributing
 + [SpikeKit Plugins](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit)
   + [Standard Plugin](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Standard-Plugin)
