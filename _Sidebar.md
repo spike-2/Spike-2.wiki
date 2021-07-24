@@ -13,5 +13,5 @@
 + Core
 + Gamble
 + Spike Store
-+ Enigma Machine
++ [Enigma Machine](https://github.com/jwMaxwell/Spike-2/wiki/Enigma)
 + [Spike-Lisp](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Lisp)
