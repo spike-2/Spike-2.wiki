@@ -10,7 +10,7 @@
 + [Understanding the Project Board](https://github.com/jwMaxwell/Spike-2/wiki/Understanding-the-Project-Board)
 
 ## Manual Pages
-+ Core
++ [Core](https://github.com/jwMaxwell/Spike-2/wiki/Core)
 + Gamble
 + Spike Store
 + [Enigma Machine](https://github.com/jwMaxwell/Spike-2/wiki/Enigma)
