@@ -34,4 +34,4 @@ This class is provided as a convenience to mimic `setInterval` with asynchronous
 + `async runOnce()` - Awaits the callback function once.
 + `stop()` - Stops the task. Any scheduled runs will still run, but no new ones will be scheduled.
 
-See the `itsServiceNotes` plugin for an example usage of `AsyncInterval`.
+See the [`itsServiceNotes` plugin](https://github.com/jwMaxwell/Spike-2/tree/main/src/plugins/itsServiceNotes) for an example usage of `AsyncInterval`.
