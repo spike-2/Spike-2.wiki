@@ -14,13 +14,13 @@ Use `$wallet` from the Gamble module.
 
 ## What can I spend Spike Bucks on?
 
-+ Items in the Spike Store
++ Items in the [Spike Store](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Store)
 + Gifting to other members (in the Gamble module)
 + Gambling (in the Gamble module)
 
 ## How do I buy things in the Spike Store?
 
-For more on the Spike Store, visit its wiki page.
+For more on the Spike Store, visit [its wiki page](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Store).
 
 ## Disclaimer on Spike Bucks balance
 
