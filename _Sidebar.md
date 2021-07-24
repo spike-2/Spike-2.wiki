@@ -1,5 +1,8 @@
 ## Contributing
 + [SpikeKit Plugins](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit)
+  + [Standard Plugin](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Standard-Plugin)
+  + [Cron Plugin](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Cron-Plugin)
+  + [Standard Library Functions/Constants](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Library-Functions-and-Constants)
 + Bug Reports
 + Feature Requests
 
