@@ -1,7 +1,5 @@
-## Plugin Development
-+ [SpikeKit](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit)
-
-## Reporting
+## Contributing
++ [SpikeKit Plugins](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit)
 + Bug Reports
 + Feature Requests
 
