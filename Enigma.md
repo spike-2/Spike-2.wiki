@@ -19,7 +19,7 @@ ref | Name of reflector to use | `B`
 Rotor Names: `I`, `II`, `III`, `IV`, `V`  
 Reflector Names: `A`, `B`, `C`
 
-Note: This enigma may have the rotors in reverse order when compared to other enigma machines.
+Note: This enigma may have the rotors in reverse order when compared to other enigma machines, including the Enigma I it emulates.
 
 ## The History
 
