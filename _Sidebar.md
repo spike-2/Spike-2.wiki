@@ -12,7 +12,7 @@
 ## Manual Pages
 + [Core](https://github.com/jwMaxwell/Spike-2/wiki/Core)
 + [Spike Bucks](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Bucks)
-+ Gamble
++ [Gamble](https://github.com/jwMaxwell/Spike-2/wiki/Gamble)
 + [Spike Store](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Store)
 + [Enigma Machine](https://github.com/jwMaxwell/Spike-2/wiki/Enigma)
 + [Spike-Lisp](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Lisp)
