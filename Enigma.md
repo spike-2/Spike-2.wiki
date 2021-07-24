@@ -25,7 +25,7 @@ Note: This enigma may have the rotors in reverse order when compared to other en
 
 The *Enigma Machine* was a device used by the German military in World War II to encode messages. This enigma machine emulates an Enigma I without a plugboard.
 
-Messages are encoded by being sent as electrical signals through a series of rotors. There were 5 of these available, and could be installed into one of three slots in the machine. Inside, the rotors are wired to match one input with one output on the other end. When a key is pressed, the electrical signal representing that letter travels through the rotors, is reflected at the end, and sent back through the rotors to light a corresponding light. The reflector ensures that a letter never encodes to itself.
+Messages are encoded by being sent as electrical signals through a series of rotors. There were 5 of these available, and could be installed into one of three slots in the machine. Each rotor could be in any of 26 positions at a given time. Inside, the rotors are wired to match one input with one output on the other end. When a key is pressed, the electrical signal representing that letter travels through the rotors, is reflected at the end, and sent back through the rotors to light a corresponding light. The reflector ensures that a letter never encodes to itself.
 
 What makes the cipher tricky is that fact that these rotors rotate. The rightmost rotor rotates once every time you press a key. Once that rotates fully, the middle rotor rotates once as well. When the middle rotor has completed a full rotation, the leftmost rotor also rotates.
 
