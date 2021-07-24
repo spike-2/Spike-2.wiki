@@ -23,6 +23,8 @@ The items that appear in the blueprint plugin are required for your SpikeKit Plu
 
 ## `AsyncInterval`
 
+This class is provided as a convenience to mimic `setInterval` with asynchronous functions.
+
 + Constructor: `new AsyncInterval(cb, interval)`
   + `cb` - {`function`} The callback function for the interval.
   + `interval` - {`number`} The interval in milliseconds (> 0) to wait between executions.
