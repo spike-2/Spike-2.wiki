@@ -16,8 +16,8 @@ r3 | Name of rotor to use in leftmost position | `III`
 r3o | Starting offset for leftmost rotor, 0<=x<=25 | `0`
 ref | Name of reflector to use | `B`
 
-Rotor Names: I, II, III, IV, V
-Reflector Names: A, B, C
+Rotor Names: `I`, `II`, `III`, `IV`, `V`  
+Reflector Names: `A`, `B`, `C`
 
 Note: This enigma may have the rotors in reverse order when compared to other enigma machines.
 
