@@ -13,7 +13,7 @@ Creates a message embed with the given title and content.
 ## `$echo`
 
 `$echo [text]`  
-Sends a message as Spike. To use this command, you need to purchase access in the Spike Store.
+Sends a message as Spike. To use this command, you need to purchase access in the [Spike Store](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Store).
 
 ## `$clear`
 
