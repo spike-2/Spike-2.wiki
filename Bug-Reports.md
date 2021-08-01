@@ -72,3 +72,5 @@ This is to list what platform(s) and app version(s) you used to generate this bu
 If you have anything else to add, do so here.
 
 Once you've completed this, Click the green `Submit New Issue` button. After a minute or two, the GitHub bot will add it to our project board, and you can track the progress of it from within the Issue. Please also be on the lookout for comments from the development team asking for more information or updating progress! Thank you for taking the time to make Spike better!
+
+To learn more about the states an issue can be in on the project board, visit the [Project Board Wiki Page](https://github.com/jwMaxwell/Spike-2/wiki/Understanding-the-Project-Board).
