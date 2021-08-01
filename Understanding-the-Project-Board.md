@@ -1,5 +1,7 @@
 We use a [Kanban-style project board](https://github.com/jwMaxwell/Spike-2/projects/1) to keep organized with feature and bug requests, as well as outstanding pull requests for code changes. As you follow your issue (you did file an issue for a bug report or feature request, right?) or PR, you'll notice it head through several columns in the board. Here's what they mean.
 
+*Collaborators: Note that Issues are not automatically progressed through the board. You'll have to do that manually.*
+
 Column|Description
 ---|---
 Ideas|New issues go here automatically. They'll either be accepted and put in the queue or denied.
