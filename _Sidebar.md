@@ -5,7 +5,7 @@
   + [Standard Plugin](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Standard-Plugin)
   + [Cron Plugin](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Cron-Plugin)
   + [Standard Library Functions and Constants](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Library-Functions-and-Constants)
-+ Bug Reports
++ [Bug Reports](https://github.com/jwMaxwell/Spike-2/wiki/Bug-Reports)
 + Feature Requests
 + [Understanding the Project Board](https://github.com/jwMaxwell/Spike-2/wiki/Understanding-the-Project-Board)
 
