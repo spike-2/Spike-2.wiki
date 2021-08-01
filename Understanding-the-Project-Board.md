@@ -11,5 +11,5 @@ In Progress|Someone's working on it now. *Collaborators: Please assign the issue
 Needs Review|Code is done, but a peer needs to review the work. New or Reopened PRs go here automatically. *Collaborators: Make sure you assign yourself or your chosen reviewer in a PR before moving it on.*
 Reviewed|The code passed peer review, but isn't merged into `main` yet. PRs with a passing review go here automatically.
 Mastered/To Be Released|The code has been merged into `main`, but not officially announced or released yet. Merged PRs go here automatically.
-Released/Announced|Spike's running this and we announced it as such.
-Won't Do|Rejected issues go here. Closed PRs with unmerged commits also go here automatically.
+Released/Announced|Spike's running this and we announced it as such. *Collaborators: Feel free to archive cards in this column after a period of time.*
+Won't Do|Rejected issues go here. Closed PRs with unmerged commits also go here automatically. *Collaborators: Feel free to archive cards in this column after a period of time.*
