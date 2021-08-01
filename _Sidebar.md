@@ -7,7 +7,7 @@
   + [Standard Library Functions and Constants](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Library-Functions-and-Constants)
 + [Bug Reports](https://github.com/jwMaxwell/Spike-2/wiki/Bug-Reports)
 + [Feature Requests](https://github.com/jwMaxwell/Spike-2/wiki/Feature-Requests)
-+ Submitting a Pull Request
++ [Submitting a Pull Request](https://github.com/jwMaxwell/Spike-2/wiki/Submitting-a-Pull-Request)
 + [Understanding the Project Board](https://github.com/jwMaxwell/Spike-2/wiki/Understanding-the-Project-Board)
 
 ## Manual Pages
