@@ -31,6 +31,7 @@ Function | Description | Example
 `;;comment;;` | A comment. | `;; this is a comment ;;`
 
 ## Definitions / Declarations
+Name | Description | Example
 --- | --- | ---
 `let` | Define a variable or multiple variables | `( let( ($a1 (0 0 0)) ($a2 (1 2 3)) ($a3 (2 4 6)) ))`
 `define` | Define a function | `(define( sum (x y) (add x y) ) (sum(2 4)) )`
