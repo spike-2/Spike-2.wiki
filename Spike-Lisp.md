@@ -29,3 +29,10 @@ Function | Description | Example
 `length` | Get length of list. | `(length (1 2 3 4)` => `4`
 `eval` | Evaluate an expression as a Spike command. Some commands, like premium or gambling commands, are unavailable in Spike-Lisp. | `(eval ("$embedify hello; world"))` will create an embed with the title "hello" and the body "world"
 `;;comment;;` | A comment. | `;; this is a comment ;;`
+
+## Definitions / Declarations
+--- | --- | ---
+`let` | Define a variable or multiple variables | `( let( ($a1 (0 0 0)) ($a2 (1 2 3)) ($a3 (2 4 6)) ))`
+`define` | Define a function | `(define( sum (x y) (add x y) ) (sum(2 4)) )`
+`lamdba` | Define a lambda (anonymous) function | `((lambda (x) (rest x)) ("a" "b" "c"))`
+`if` | Create an "if" statement | `(if 0 (print (1 2 3)) (print (4 5 6) )` => `5, 6`
