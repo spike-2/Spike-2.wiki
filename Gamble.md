@@ -13,7 +13,7 @@ Payout: 2.2x
 ### `$dice`
 `$dice [wager]`
 
-The game of dice consists of rolling 2 fair dice. 
+The game of dice consists of rolling 2 fair. six-sided dice. 
 
 Outcome|Win
 ---|---
