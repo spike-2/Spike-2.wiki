@@ -7,8 +7,8 @@ Welcome to the only casino in the world that accepts [Spike Bucks](https://githu
 
 The simple game of tossing a coin tries to stay as true to reality as possible. While a coin toss is fairly close to 50/50 odds, it isn't perfectly fair. In fact, depending on the person tossing the coin, the type of coin, and the coin-face chosen, the odds of winning are often closer to 49/51. $cointoss has 49/51 odds, in favor of Spike. To keep the game more balanced, the winnings have been raised so that the user will make more than double their wager when the win.
 
-Odds: 51/49  
-Payout: 2.2x
+**Odds:** 51/49 in favor of Spike  
+**Payout:** 2.2x wager
 
 ### `$dice`
 `$dice [wager]`
