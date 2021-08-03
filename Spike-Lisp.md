@@ -24,6 +24,14 @@ Function | Description | Example
 `sub` | Find difference of all values in list, left to right. | `(sub (7 4 1))` => `2`
 `mult` | Find product of all values in list, left to right. | `(mult (1 2 3 4))` => `24`
 `div` | Find quotient of all values in list, left to right. | `(div (56 8))` => `7`
+`mod` | Find remainder of all values in list, left to right. | `(mod (15 3))` => `0`
+`eq` | Find equality of all values in list | `(eq (1 1 1 1))` => `true`
+`neq` | Find the inequality of all values in list | `(neq (1 1 1 1))` => `false`
+`gt` | Find if list is sorted in reverse order (i.e. greater than) | `(gt (7 4))` => `true`
+`lt` | Find if list is sorted (i.e. less than) | `(lt (1 4)` => `true`
+`and` | Find conjunction of all values in list | `(and (1 1 1 1))` => `true`
+`or` | Find disjunction of all values in list | `(or (0 0 0 1))` => `true`
+`sort` | Sort a list | `(sort (5 3 2 4 1))` => `(1 2 3 4 5)`
 `push` | Push value to end of list. | `(push (4 (1 2 3)))` => `(1 2 3 4)`
 `get` | Get value at given index of list. | `(get (2 (1 2 3 4 5)))` => `3`
 `length` | Get length of list. | `(length (1 2 3 4)` => `4`
