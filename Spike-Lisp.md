@@ -34,6 +34,7 @@ Function | Description | Example
 `sort` | Sort a list | `(sort (5 3 2 4 1))` => `(1 2 3 4 5)`
 `push` | Push value to end of list. | `(push (4 (1 2 3)))` => `(1 2 3 4)`
 `get` | Get value at given index of list. | `(get (2 (1 2 3 4 5)))` => `3`
+`cp` | Copy a given array | `(cp (1 2 3 4))` => `(1 2 3 4)`
 `length` | Get length of list. | `(length (1 2 3 4)` => `4`
 `eval` | Evaluate an expression as a Spike command. Some commands, like premium or gambling commands, are unavailable in Spike-Lisp. | `(eval ("$embedify hello; world"))` will create an embed with the title "hello" and the body "world"
 `;;comment;;` | A comment. | `;; this is a comment ;;`
