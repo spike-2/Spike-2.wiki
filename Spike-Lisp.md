@@ -46,3 +46,30 @@ Name | Description | Example
 `define` | Define a function | `(define( sum (x y) (add x y) ) (sum(2 4)) )`
 `lamdba` | Define a lambda (anonymous) function | `((lambda (x) (rest x)) ("a" "b" "c"))`
 `if` | Create an "if" statement | `(if 0 (print (1 2 3)) (print (4 5 6) )` => `5, 6`
+
+## Mounting / Calling Programs
+If you would like to save your program, you can use the `$mount` command followed by the name of you program and the code. 
+````
+$mount example
+```lisp
+(print ("This is an example"))
+```
+````
+
+To run a program that you or someone else has previously saved, you can use the `$call` command followed by the name of the program and any required parameters.
+```
+$call example
+```
+
+## Adding Parameters to Programs
+If you plan to save your code but would like to have some user input (for example, a string to print out), you will need to use program parameters. The names of the parameters variables are $0, $1, $2, etc. If your code contains a variable with the same name as a program parameter, it will be overwritten.
+````
+$mount example
+```lisp
+(print (add ($0 $1)))
+```
+````
+To add parameters to program calls, you simply append them to the end of the `$call` command (comma separated).
+```
+$call example 5 7
+```
