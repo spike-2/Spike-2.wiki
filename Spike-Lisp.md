@@ -73,3 +73,38 @@ To add parameters to program calls, you simply append them to the end of the `$c
 ```
 $call example 5 7
 ```
+## Example programs
+### Hello, world!
+This is everyone's first program and it should be yours too.
+```
+(print ("Hello, world!"))
+```
+
+### FizzBuzz
+The goal of FizzBuzz is to a program that prints each number from 1 to 100. For each multiple of 3, print "Fizz" instead of the number. For each multiple of 5, print "Buzz" instead of the number. For numbers which are multiples of both 3 and 5, print "FizzBuzz" instead of the number.
+```
+(
+  define( fb (num) 
+  (
+    if (eq ((mod (num 3)) (mod (num 5)) 0)) 
+      (head ("FizzBuzz")) 
+      (if (eq ((mod (num 3)) 0))
+        (head ("Fizz"))
+        (if (eq ((mod(num 5)) 0))
+          (head ("Buzz"))
+          (head (add (head (num) "")))
+        )
+      )
+  ))
+  
+  (
+    define ( loop (x) 
+      (if (gt (push (20 (cp x)))) 
+        ((fb (x)) (loop ((add (push (1 x))))))
+        (fb (x))
+      )
+    ) 
+    (loop (1)) 
+  )
+)
+```
