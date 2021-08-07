@@ -4,8 +4,7 @@ Lisp is a functional language. There are no variables. Everything is a function 
 
 ## Message Format
 
-To properly run Spike Lisp code, run commands with the following format, noting the newlines as well. Replace `{bt}` with the backtick character.
-
+To properly run Spike Lisp code, run commands with the following format, noting the newlines as well.
 ````
 $exec
 ```lisp
