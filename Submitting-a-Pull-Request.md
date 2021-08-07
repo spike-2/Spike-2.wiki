@@ -1,7 +1,7 @@
 So, you want to add a new feature in Spike, eh? It's a fairly simple endeavor, but please be sure to follow instructions carefully so we get all the information we need to approve this feature!
 
 ## Code Formatting
-We use the `prettier` VS Code extension for formatting code. Please also format your code using this tool before submitting a PR.
+We use the `prettier` VS Code extension with default settings for formatting code. Please also format your code using this tool before submitting a PR.
 
 To install in VS Code, open the Command Pallette (`CTRL + P` on Windows/Linux, `SHIFT + CMD + P1 on Mac), then enter
 
