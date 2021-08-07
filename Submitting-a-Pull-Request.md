@@ -1,5 +1,16 @@
 So, you want to add a new feature in Spike, eh? It's a fairly simple endeavor, but please be sure to follow instructions carefully so we get all the information we need to approve this feature!
 
+## Code Formatting
+We use the `prettier` VS Code extension for formatting code. Please also format your code using this tool before submitting a PR.
+
+To install in VS Code, open the Command Pallette (`CTRL + P` on Windows/Linux, `SHIFT + CMD + P1 on Mac), then enter
+
+```
+ext install esbenp.prettier-vscode
+```
+
+## Submitting the Pull Request
+
 To submit a Pull Request, visit [this link](https://github.com/jwMaxwell/Spike-2/compare), or select "Pull requests" from the menu. You'll be presented with a template containing a few important questions to answer. Not all questions will pertain to all PRs.
 
 ```
