@@ -14,6 +14,7 @@
 + [Core](https://github.com/jwMaxwell/Spike-2/wiki/Core)
 + [Spike Bucks](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Bucks)
 + [Gamble](https://github.com/jwMaxwell/Spike-2/wiki/Gamble)
++ [Bet](https://github.com/jwMaxwell/Spike-2/wiki/Bet)
 + [Spike Store](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Store)
 + [Enigma Machine](https://github.com/jwMaxwell/Spike-2/wiki/Enigma)
 + [Spike-Lisp](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Lisp)
