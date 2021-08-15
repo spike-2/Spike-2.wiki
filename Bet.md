@@ -10,6 +10,8 @@ Description of the bet
 :emoji: bet_amount win_amount What this wager means
 ...
 ```
+Please ensure emoji get fully rendered. Don't send just the `:emoji_code:`.
+
 Your bet will be assigned a unique ID, which you as the creator will need to end it later.
 
 ## Wagering on a Bet
