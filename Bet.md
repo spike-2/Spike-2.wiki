@@ -10,7 +10,7 @@ Description of the bet
 :emoji: bet_amount win_amount What this wager means
 ...
 ```
-Please ensure emoji get fully rendered. Don't send just the `:emoji_code:`.
+Please ensure emoji get fully rendered. Don't send just the `:emoji_code:`. Only Discord default emoji and guild emoji for the guild Spike is in are valid. Don't use emoji from another guild.
 
 Your bet will be assigned a unique ID, which you as the creator will need to end it later.
 
