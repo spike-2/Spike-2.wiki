@@ -71,10 +71,10 @@ List any new packages you installed. We should be able to install them with `npm
 
 Write clear instructions to thoroughly test your contribution. PRs lacking adequate testing instructions will be closed and not investigated further. Instructions like switching to the feature branch, enabling a plugin, and `npm install` can be left out.
 
-1. Run `$command`
-2. Verify that `I'm a teapot` shows as a response
-3. Verify that `$help` shows the new `$command`
-4. Verify that `$help command` shows the appropriate help text
+- [ ] Run `$command`
+- [ ] Verify that `I'm a teapot` shows as a response
+- [ ] Verify that `$help` shows the new `$command`
+- [ ] Verify that `$help command` shows the appropriate help text
 
 ```
 **Additional context**
