@@ -4,7 +4,7 @@ This plugin allows admins and bot experts to draft announcements, get approval, 
 
 Send a message with the following format: `$announce title ; content`
 
-Spike will then delete your invocation message and reply with an embed. Your title will be prepended with `Admin Announcement: ` to allow for reaction processing. Spike will then react with a series of reactions for approval or cancellation of an announcement.
+Spike will then delete your invocation message and reply with an embed. Your title will be prepended with `Admin Announcement:` to allow for reaction processing. Spike will then react with a series of reactions for approval or cancellation of an announcement.
 
 ## Approving/Cancelling an announcement
 
