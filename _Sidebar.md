@@ -1,4 +1,5 @@
 + [Home](https://github.com/jwMaxwell/Spike-2/wiki)
++ [Changelog](https://github.com/jwMaxwell/Spike-2/wiki/Changelog)
 
 ## Contributing
 + [SpikeKit Plugins](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit)
