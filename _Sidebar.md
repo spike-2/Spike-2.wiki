@@ -18,3 +18,4 @@
 + [Spike Store](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Store)
 + [Enigma Machine](https://github.com/jwMaxwell/Spike-2/wiki/Enigma)
 + [Spike-Lisp](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Lisp)
++ [Competitive Programming](https://github.com/jwMaxwell/Spike-2/wiki/Competitive-Programming)
