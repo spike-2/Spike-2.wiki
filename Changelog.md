@@ -1,0 +1,10 @@
+## 6 September 2021 [TBA]
+* Reminder pings the creator (#11, #39)
+* SpikeKit now supports Reactions and Startup Functions (#6)
+* Bug Report, Feature Request, Pull Request updates (#12, #21)
+* New Spike-Lisp functions, store/call functions (#9, #23, #24)
+* Betting (#8, #28, #29, #30)
+* Officially launch wiki (#7, #13. #20, #25)
+* Competitive Programming (#14, #44)
+* Spike is out of beta!
+* Add Founding Bulldog and Early Access to Spike Store (#37, #41, #42)
