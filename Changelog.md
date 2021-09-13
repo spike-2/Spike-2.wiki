@@ -1,8 +1,8 @@
-## 6 September 2021 [TBA]
+## Upcoming Release
 * Reminder pings the creator (#11, #39)
 * SpikeKit now supports Reactions and Startup Functions (#6)
 * Bug Report, Feature Request, Pull Request updates (#12, #21)
-* New Spike-Lisp functions, store/call functions (#9, #23, #24)
+* New Spike-Lisp functions, store/call functions, operators (#9, #23, #24, #51)
 * Betting (#8, #28, #29, #30)
 * Officially launch wiki (#7, #13. #20, #25)
 * Competitive Programming (#14, #44)
