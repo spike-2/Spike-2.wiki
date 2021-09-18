@@ -14,6 +14,7 @@ Cron Plugins execute code on an interval.
 The items that appear in the blueprint plugin are required for your SpikeKit Plugin to function correctly. Nothing else should be exported from the `main.js` module.
 
 + `const NAME` - {`string`} The display name of your plugin.
++ `const SLUG` - {`string`} Slug used to programmatically refer to the plugin. Lowercase letters, numbers, and dashes only.
 + `const AUTHOR` - {`string`} The author(s) of your plugin.
 + `function startCron(bot)` - Called to start tasks on an interval.
   + `bot` - {`Discord.Client`} The instantiated Discord Client for use in SpikeKit functions.
