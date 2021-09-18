@@ -14,6 +14,7 @@ Standard Plugins accept and act upon commands given with the bot's prefix.
 The items that appear in the blueprint plugin are required for your SpikeKit Plugin to function correctly. Nothing else should be exported from the `main.js` module.
 
 + `const NAME` - {`string`} The display name of your plugin.
++ `const SLUG` - {`string`} Slug used to programmatically refer to the plugin. Lowercase letters, numbers, and dashes only.
 + `const AUTHOR` - {`string`} The author(s) of your plugin.
 + `const COMMANDS` - {`string[]`} The commands your plugin supports. Do not include the prefix.
 + `function help(prefix, command, args)` - Handles help requests for commands in your plugin.
