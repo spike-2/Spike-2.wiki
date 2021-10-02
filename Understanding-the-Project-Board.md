@@ -4,7 +4,7 @@ We use a [Kanban-style project board](https://github.com/jwMaxwell/Spike-2/proje
 
 Column|Description
 ---|---
-Ideas|New issues go here automatically. They'll either be accepted and put in the queue or denied.
+Ideas|New issues go here automatically. They'll either be accepted and put in the queue or denied. **Please do not start work on these Issues until they are accepted.**
 Accepted/To-Do|The queue (in no particular order) of accepted issues.
 On Hold|Someone started working on it, but something else came up. This may be due to a dependency, waiting on information, or something more important came up. *Collaborators: Always comment with a reason why the issue is being put on hold when you do so.*
 In Progress|Someone's working on it now. *Collaborators: Please assign the issue to yourself when you start work if it isn't already. Please start branch names with the name of the issue if applicable (e.g. `#13-info-to-wiki`). Please start commit messages with the name of the issue if applicable (e.g. `#13: Added wiki to $info`).*
