@@ -1,5 +1,10 @@
 So, you want to add a new feature in Spike, eh? It's a fairly simple endeavor, but please be sure to follow instructions carefully so we get all the information we need to approve this feature!
 
+## Before You Begin Work on an Existing Issue
+Please make sure that an Issue is in the `Accepted/To-Do` state before beginning work on it. You can check by looking at the Projects section of the sidebar for where it is on the Roadmap. Issues still in the `Ideas` state haven't been considered by the maintainers, so there's a chance those requests could be denied.
+
+If you're actively working on an Issue that's in `Accepted/To-Do`, please leave a comment indicating such, and we'll move it to `In Progress` so others don't also work on it unnecessarily!
+
 ## Code Formatting
 We use `prettier` for formatting code. Our settings are present in `package.json`: the defaults. Please also format your code using this tool before submitting a PR. Note that some of our files may not be formatted with prettier currently, but will be formatted when they're next edited.
 
