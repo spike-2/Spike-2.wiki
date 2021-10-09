@@ -4,9 +4,9 @@
 * Bug Report, Feature Request, Pull Request updates (#12, #21)
 * New Spike-Lisp functions, store/call functions, operators (#9, #23, #24, #51)
 * Betting (#8, #28, #29, #30)
-* Officially launch wiki (#7, #13. #20, #25)
-* Competitive Programming (#14, #44)
-* Spike is out of beta!
-* Add Founding Bulldog and Early Access to Spike Store (#37, #41, #42)
+* Officially launch wiki (#7, #13, #20, #25)
+* Competitive Programming (#15, #44)
+* Spike Store improvements; Prep for new items (#37, #41)
 * Paginate help menu (#38, #54)
 * ITS Service Notes defense (#14, #52)
+* Set Spike's Activity Status (#48, #49, #56)
