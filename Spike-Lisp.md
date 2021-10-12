@@ -12,20 +12,21 @@ $exec
 ```
 ````
 ## Available Operators
+Operator | Description | Example
 --- | --- | ---
 `+` | Adds all elements within a list | `(+ 1 2 3)` => `6`
 `-` | Subtracts all elements in a list, left to right | `(- 10 4 2)` => `4`
 `*` | Multiplies all elements in a list | `(* 2 3 4)` => `24`
 `/` | Divides all elements in a list, left to right | `(/ 144 12 3)` => `4`
-`%` | Modulo 
-`|` | 
-`&` | 
-`>` | 
-`<` | 
-`>=` | 
-`<=` | 
-`=` | 
-`~` | 
+`%` | Modulo |
+`\|` | |
+`&` | |
+`>` | |
+`<` | |
+`>=` | |
+`<=` | |
+`=` | |
+`~` | |
 
 ## Available Functions
 
