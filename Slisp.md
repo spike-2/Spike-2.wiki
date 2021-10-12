@@ -18,7 +18,8 @@ Operator | Description | Example
 `-` | Subtracts all elements in a list, left to right | `(- 10 4 2)` => `4`
 `*` | Multiplies all elements in a list | `(* 2 3 4)` => `24`
 `/` | Divides all elements in a list, left to right | `(/ 144 12 3)` => `4`
-`%` | Modulo all elements in a list, left to right | `(% 15 20 3)` => 0`
+`%` | Modulo all elements in a list, left to right | `(% 15 20 3)` => `0`
+`^` | Returns x1 to the power of x2 ... to the power of n | `(^ 2 2 2 2)` => `256`  
 
 ## Available Functions
 
@@ -30,6 +31,7 @@ Function | Description | Example
 `cdr` | Get list without first element. | `(cdr '(1 2 3 4))` => `(2 3 4)`
 `eq` | Returns true if the two values are equal | `(eq 'g 'r)` => `()`
 `cons` | Pushes an element to the front of a list | `(cons 'a '(b c d e))` => `(a b c d e)`
+`cond` | Creates a conditional statement | `(cond ('() (print "this is false") ('t (print "this is true"))` => `This is true`
 
 `print` | Print input | `(print '(1 2 3 4))`
 
@@ -37,69 +39,7 @@ Function | Description | Example
 ## Definitions / Declarations
 Name | Description | Example
 --- | --- | ---
-`let` | Define a variable or multiple variables | `( let( ($a1 (0 0 0)) ($a2 (1 2 3)) ($a3 (2 4 6)) ))`
-`define` | Define a function | `(define( sum (x y) (add x y) ) (sum(2 4)) )`
-`lamdba` | Define a lambda (anonymous) function | `((lambda (x) (rest x)) ("a" "b" "c"))`
-`if` | Create an "if" statement | `(if 0 (print (1 2 3)) (print (4 5 6) )` => `5, 6`
-
-## Mounting / Calling Programs
-If you would like to save your program, you can use the `$mount` command followed by the name of you program and the code. 
-````
-$mount example
-```lisp
-(print ("This is an example"))
-```
-````
-
-To run a program that you or someone else has previously saved, you can use the `$call` command followed by the name of the program and any required parameters.
-```
-$call example
-```
-
-## Adding Parameters to Programs
-If you plan to save your code but would like to have some user input (for example, a string to print out), you will need to use program parameters. The names of the parameters variables are $0, $1, $2, etc. If your code contains a variable with the same name as a program parameter, it will be overwritten.
-````
-$mount example
-```lisp
-(print (add ($0 $1)))
-```
-````
-To add parameters to program calls, you simply append them to the end of the `$call` command (comma separated).
-```
-$call example 5 7
-```
-## Example programs
-### Hello, world!
-This is everyone's first program and it should be yours too.
-```
-(print ("Hello, world!"))
-```
-
-### FizzBuzz
-The goal of FizzBuzz is to a program that prints each number from 1 to 100. For each multiple of 3, print "Fizz" instead of the number. For each multiple of 5, print "Buzz" instead of the number. For numbers which are multiples of both 3 and 5, print "FizzBuzz" instead of the number.
-```
-(
-  define( fb (num) 
-  (
-    if (eq ((mod (num 3)) (mod (num 5)) 0)) 
-      (head ("FizzBuzz")) 
-      (if (eq ((mod (num 3)) 0))
-        (head ("Fizz"))
-        (if (eq ((mod(num 5)) 0))
-          (head ("Buzz"))
-          (head (add (head (num) "")))
-        )
-      )
-  ))
-  
-  (
-    define ( loop (x) 
-      (if (gt (push (20 (cp x)))) 
-        ((fb (x)) (loop ((add (push (1 x))))))
-        (fb (x))
-      )
-    ) 
-    (loop (1)) 
-  )
-)
-```
+`set` | Define a variable | `(set x (cdr '(1 2 3 4)))`
+`setq` | Define a quoted variable | `(set x 25)`
+`defun` | Define a function | `(define sum (x y) (+ x y))`
+`lamdba` | Define a lambda (anonymous) function | `(lambda (x) (cdr x)) '(a b c)`
