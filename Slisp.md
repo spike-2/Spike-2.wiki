@@ -32,7 +32,6 @@ Function | Description | Example
 `eq` | Returns true if the two values are equal | `(eq 'g 'r)` => `()`
 `cons` | Pushes an element to the front of a list | `(cons 'a '(b c d e))` => `(a b c d e)`
 `cond` | Creates a conditional statement | `(cond ('() (print "this is false") ('t (print "this is true"))` => `This is true`
-
 `print` | Print input | `(print '(1 2 3 4))`
 
 
