@@ -14,6 +14,8 @@ To install in VS Code, open the Command Pallette (`CTRL + P` on Windows/Linux, `
 ext install esbenp.prettier-vscode
 ```
 
+The workspace settings present in our repository will automatically set prettier as the code formatter and enable formatting on save.
+
 ## Submitting the Pull Request
 
 To submit a Pull Request, visit [this link](https://github.com/jwMaxwell/Spike-2/compare), or select "Pull requests" from the menu. You'll be presented with a template containing a few important questions to answer. Not all questions will pertain to all PRs.
