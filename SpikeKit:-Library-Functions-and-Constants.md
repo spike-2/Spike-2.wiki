@@ -26,3 +26,6 @@ SpikeKit provides several functions and constants to provide your SpikeKit Plugi
   + `footer` - {`string`} Footer text
   + `footerImageURL` - {`string`} A fully qualified URL to an image to display as the footer avatar image.
   + _Upcoming: `color` - {`SpikeKit.COLORS`} Color for the embed. Must be in the enum; see code for options. Default is `COLORS.PURPLE`_
++ _Upcoming: `function throwErr(msg, key)` - Replies to a message with a predefined error message._
+  + `msg` - {`Discord.Message`} The inbound Discord Message passed to you through a blueprint function.
+  + `key` - {`string`} The key in `errors.json` of the error you wish to send. If the key doesn't exist, an `Unknown Error` will be thrown.
