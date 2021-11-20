@@ -2,14 +2,14 @@ Code execution is powered by [Piston](https://github.com/engineer-man/piston), t
 
 Run `$challenges` to see active challenges. You'll get their IDs there as well.
 
-To submit code, send a message with the following format (don't escape the backticks):
+To submit code, send a message with the following format:
 
-```
+````
 $submitcode ID
-\`\`\`language
+```language
 code here
-\`\`\`
 ```
+````
 
 You will receive input via STDIN and are expected to output your results via STDOUT. The prompt may give you test cases to try, but there will also be hidden ones you will need to pass in order to be successful.
 
