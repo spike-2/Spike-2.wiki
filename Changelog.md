@@ -10,3 +10,4 @@
 * Paginate help menu (#38, #54)
 * ITS Service Notes defense (#14, #52)
 * Set Spike's Activity Status (#48, #49, #56)
+* New text emoji `/shocked` (#60)
