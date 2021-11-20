@@ -1,9 +1,10 @@
 SpikeKit provides several functions and constants to provide your SpikeKit Plugin with the necessary capabilities of a bot. These are all accessed by the `spikeKit` import present in both blueprint plugins.
 
 + `SECOND`, `MINUTE`, and `HOUR` - {`number`} millisecond constants representing these units of time.
++ _Upcoming: `COLORS` - {"enum" Object of `number`s} Valid colors to be used with embeds (in hex color codes). See the codebase for options. Default is `PURPLE`._
 + `function send(content, channel, bot)` - Send a message to a channel of your choice.
   + `content` - {`Discord.MessageEmbed`} A MessageEmbed generated with `createEmbed()`.
-  + `channel` - {`string`} The name of the channel you wish to send to *without the leading #*.
+  + `channel` - {`string`} The name of the channel you wish to send to *without the leading #*. See `consts.json`.
   + `bot` - {`Discord.Client`} The instantiated Discord Client passed to you through a blueprint function.
   + Throws
     + "Invalid bot" if the bot is not properly provided.
@@ -24,3 +25,4 @@ SpikeKit provides several functions and constants to provide your SpikeKit Plugi
   + `monotype` - {`boolean`} True if the content should be escaped with \`\`\`yaml
   + `footer` - {`string`} Footer text
   + `footerImageURL` - {`string`} A fully qualified URL to an image to display as the footer avatar image.
+  + _Upcoming: `color` - {`SpikeKit.COLORS`} Color for the embed. Must be in the enum; see code for options. Default is `COLORS.PURPLE`_
