@@ -3,4 +3,4 @@ SpikeKit is the plugin mechanism for Spike, allowing community members to more e
 + **[Standard Plugins](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Standard-Plugin)** accept and act upon commands given with the bot's prefix.
 + **[Cron Plugins](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Cron-Plugin)** execute code on an interval.
 
-SpikeKit also provides plugins with a [Standard Library of Functions and Constants](https://github.com/jwMaxwell/Spike-2/wiki/SpikeKit:-Library-Functions-and-Constants) to aid development.
+SpikeKit also provides plugins with a Standard Library of Functions and Constants to aid development. Please see the inline documentation in [`spikeKit.js`](https://github.com/jwMaxwell/Spike-2/blob/main/src/spikeKit.js) for more information.
