@@ -17,6 +17,5 @@
 + [Bet](https://github.com/jwMaxwell/Spike-2/wiki/Bet)
 + [Spike Store](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Store)
 + [Enigma Machine](https://github.com/jwMaxwell/Spike-2/wiki/Enigma)
-+ [Slisp](https://github.com/jwMaxwell/Spike-2/wiki/Slisp)
-+ [Spike-Lisp (Deprecated)](https://github.com/jwMaxwell/Spike-2/wiki/Spike-Lisp)
++ [Slisp (Coming Soon)](https://github.com/jwMaxwell/Spike-2/wiki/Slisp)
 + [Competitive Programming](https://github.com/jwMaxwell/Spike-2/wiki/Competitive-Programming)
