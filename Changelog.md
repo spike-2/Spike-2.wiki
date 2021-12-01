@@ -1,4 +1,6 @@
-## Upcoming Release [Features may be live, but have not been formally announced yet]
+## Upcoming Release (These features may be live, but have not been announced yet.)
+
+## 30 November 2021 (Some features live for much longer, though.)
 * Now running on Discord.js version 13 (#32, #63)
 * Reminder pings the creator (#11, #39)
 * SpikeKit now supports Reactions and Startup Functions (#6)
