@@ -1,4 +1,5 @@
 ## Upcoming Release [Features may be live, but have not been formally announced yet]
+* Now running on Discord.js version 13 (#32, #63)
 * Reminder pings the creator (#11, #39)
 * SpikeKit now supports Reactions and Startup Functions (#6)
 * Bug Report, Feature Request, Pull Request updates (#12, #21)
@@ -11,3 +12,4 @@
 * ITS Service Notes defense (#14, #52)
 * Set Spike's Activity Status (#48, #49, #56)
 * New text emoji `/shocked` (#60)
+* Verification Quality of Life Improvements (#64, #67, #66, #68)
